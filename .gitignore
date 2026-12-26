@@ -1,0 +1,61 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_ed25519
+*.pub
+
+# Credentials and tokens
+secrets/
+credentials/
+*.credentials
+*.secret
+*.token
+
+# Cloud credentials
+.aws/
+.azure/
+.gcloud/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated logs
+logs/*.jsonl
+logs/*.log
+logs/*.csv
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Downloaded security tools
+gitleaks
+gitleaks_*.tar.gz
